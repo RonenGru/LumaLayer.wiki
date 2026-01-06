@@ -1,0 +1,98 @@
+LumaMeter Build Guide
+
+# 🔌 LumaMeter V2 Build Guide
+
+## Overview
+The **LumaMeter** is an Open Hardware scientific instrument designed for Filament Painting.
+It measures the **Transmission Distance (TD)** and **Hex Color Code** of any 3D printer filament and transmits it wirelessly to the LumaLayer software.
+
+**Cost:** Approx. $15 - $30 USD.
+**Time:** 2 - 4 Hours.
+**Difficulty:** Beginner Soldering.
+
+---
+
+## 1. Bill of Materials (BOM)
+
+| Component | Description | Search Terms |
+| :--- | :--- | :--- |
+| **Microcontroller** | ESP32 DevKit V1 (30 or 38 pin) | `ESP32 WROOM-32 DevKit V1` |
+| **Color Sensor** | TCS34725 RGB Sensor Module | `TCS34725 Module` or `GY-33` |
+| **Display** | 0.91" OLED Screen (I2C) | `0.91 OLED I2C 128x32` |
+| **LED** | 5mm White LED (Clear Lens) | `5mm White LED Clear` |
+| **Resistor** | 100 Ohm or 220 Ohm | `100 Ohm Resistor` |
+| **Perfboard** | 70x90mm Prototyping Board | `Double Sided PCB Prototype Board` |
+| **Wires** | 26AWG Wire or DuPont Cables | `Silicone Wire 26AWG` |
+| **Misc** | Heat Shrink, M3 Screws (x4) | |
+
+---
+
+## 2. 3D Printed Parts
+Download the STL files from the repository's `/stl` folder.
+*   **Housing_Body.stl**: The main case.
+*   **Housing_Lid.stl**: The top cover.
+*   **Sensor_Sled.stl**: The internal mount for the sensor.
+*   **LED_Crown.stl**: The cap for the light source.
+
+**Print Settings:**
+*   **Material:** **Black PLA** (Must be opaque to block light!).
+*   **Layer Height:** 0.2mm.
+*   **Infill:** 100% (Crucial for light blocking).
+*   **Support:** None required (Designed for printing flat).
+
+---
+
+## 3. Wiring Diagram
+We use standard I2C connections.
+
+### **The Sensor (TCS34725)**
+*   **VIN** → 3.3V
+*   **GND** → GND
+*   **SDA** → ESP32 Pin **D21**
+*   **SCL** → ESP32 Pin **D22**
+*   **LED/INT** → ESP32 Pin **D5** (Controls the bottom light)
+
+### **The Display (OLED)**
+*   **VCC** → 3.3V
+*   **GND** → GND
+*   **SDA** → ESP32 Pin **D21** (Shared)
+*   **SCL** → ESP32 Pin **D22** (Shared)
+
+### **The Top LED (Transmission Light)**
+*   **Long Leg (+)** → Resistor → ESP32 Pin **D4**
+*   **Short Leg (-)** → GND
+
+---
+
+## 4. Firmware Installation (The Easy Way)
+You do not need to install Arduino IDE!
+
+1.  Connect your ESP32 to your computer via USB.
+2.  Go to the **[LumaMeter Web Installer](https://ronengru.github.io/LumaLayer/flash.html)**.
+3.  Click **Connect & Install**.
+4.  Select your device port.
+5.  *Tip: If it fails to connect, hold the **BOOT** button on the ESP32 while clicking Install.*
+
+### **Connecting to WiFi**
+1.  After flashing, the LumaMeter screen will say: **"Connect to: LumaMeter_Setup"**.
+2.  Use your phone to connect to that WiFi Hotspot.
+3.  A configuration page will pop up automatically.
+4.  Select your Home WiFi network and enter your password.
+5.  The device will reboot and show **"READY"**.
+
+---
+
+## 5. Using with LumaLayer
+1.  Open **LumaLayer** on your PC.
+2.  Click the toggle **"🔴 Link LumaMeter"**.
+3.  Insert filament into the slot.
+4.  Watch the sliders move automatically!
+
+***
+
+**Review:**
+Does that cover everything?
+Is the "LED/INT -> D5" instruction correct for your specific board? (Some boards label it differently).
+Is the "LumaMeter_Setup" hotspot name accurate to your latest code?
+
+If it looks good, paste it into the Wiki! 📝✅
