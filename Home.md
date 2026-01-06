@@ -29,15 +29,20 @@ It measures the **Transmission Distance (TD)** and **Hex Color Code** of any 3D 
 
 ## 2. 3D Printed Parts
 Download the STL files from the repository's `/stl` folder.
-*   **Housing_Body.stl**: The main case.
-*   **Housing_Lid.stl**: The top cover.
-*   **Sensor_Sled.stl**: The internal mount for the sensor.
-*   **LED_Crown.stl**: The cap for the light source.
+*   **Bottom_stl**: The main case.
+*   **Top_stl**: The top cover.
+*   **Tower_Cover.stl**: A Cover for the LED Housing.
+*   **Perboard_Base.stl**: Base Riser for Perfboard.
+*   **USB_Cover**: An attractive cover for USB hole
+*   **LED_Screen_Press_Fit** Cover for LED holder
+*   **Sensor_Housing_Bottom** Holder for the sensor
+*   **Top_LED_Insert** Holder for top LED
+*   **Filament_Guide** Guide for Inserting Filament
 
 **Print Settings:**
 *   **Material:** **Black PLA** (Must be opaque to block light!).
 *   **Layer Height:** 0.2mm.
-*   **Infill:** 100% (Crucial for light blocking).
+*   **Infill:** 40% (Crucial for light blocking).
 *   **Support:** None required (Designed for printing flat).
 
 ---
@@ -89,10 +94,3 @@ You do not need to install Arduino IDE!
 4.  Watch the sliders move automatically!
 
 ***
-
-**Review:**
-Does that cover everything?
-Is the "LED/INT -> D5" instruction correct for your specific board? (Some boards label it differently).
-Is the "LumaMeter_Setup" hotspot name accurate to your latest code?
-
-If it looks good, paste it into the Wiki! 📝✅
