@@ -17,7 +17,7 @@ It measures the **Transmission Distance (TD)** and **Hex Color Code** of any 3D 
 | Component | Description | Search Terms |
 | :--- | :--- | :--- |
 | **Microcontroller** | ESP32 DevKit V1 (30 or 38 pin) | `ESP32 WROOM-32 DevKit V1` |
-| **Color Sensor** | TCS34725 RGB Sensor Module | `TCS34725 Module` or `GY-33` |
+| **Color Sensor** | TCS34725 RGB Sensor Module | `TCS34725 RGB Sensor Module (I2C)` |
 | **Display** | 0.91" OLED Screen (I2C) | `0.91 OLED I2C 128x32` |
 | **LED** | 5mm White LED (Clear Lens) | `5mm White LED Clear` |
 | **Resistor** | 100 Ohm or 220 Ohm | `100 Ohm Resistor` |
