@@ -1,4 +1,4 @@
-# 📘 ### LumaLayer User Guide
+# 📘 LumaLayer User Guide
 
 Welcome to LumaLayer! This tool is designed to turn 2D images into 3D filament paintings. This guide will walk you through the interface and the advanced features.
 
