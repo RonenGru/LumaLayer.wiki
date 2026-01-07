@@ -2,6 +2,10 @@
 
 Welcome to LumaLayer! This tool is designed to turn 2D images into 3D filament paintings. This guide will walk you through the interface and the advanced features.
 
+### **Key Concepts**
+*   **Height = Brightness:** Dark pixels print low. Light pixels print high.
+*   **Blending:** Unlike normal 3D printing, we use thin layers. A 0.2mm layer of Blue is transparent. A 1.0mm layer of Blue is solid. We layer them like watercolors.
+
 ---
 
 ## 1. The Main Interface
