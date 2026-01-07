@@ -34,7 +34,7 @@ Download the STL files from the repository here:
 *   **Bottom_stl**: The main case.
 *   **Top_stl**: The top cover.
 *   **Tower_Cover.stl**: A Cover for the LED Housing.
-*   **Perboard_Base.stl**: Base Riser for Perfboard.
+*   **Perfboard_Base.stl**: Base Riser for Perfboard.
 *   **USB_Cover**: An attractive cover for USB hole
 *   **LED_Screen_Press_Fit**: Cover for LED holder
 *   **Sensor_Housing_Bottom**: Holder for the sensor
