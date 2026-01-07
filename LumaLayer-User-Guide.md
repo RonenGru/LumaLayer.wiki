@@ -87,6 +87,3 @@ For the STL to print correctly, your slicer settings **must** match the software
 *   **Walls:** 1 Wall is usually sufficient for relief art.
 
 ***
-
-**How does that look?**
-It covers everything we built. Copy-paste that into your new Wiki page, and your documentation is done! 📝✅
