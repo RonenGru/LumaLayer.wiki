@@ -14,13 +14,37 @@ The screen is divided into three main sections:
 2.  **Center Panel (Reference):** Your source image. This is where you use tools like **Magic Wand** and **Magic Lift**.
 3.  **Right Panel (Simulation):** The preview. This shows you what the print will look like based on physics (blending) or slicer logic (zones).
 
-### **The "Ladder" (Visualizer)**
-Between the Reference and Simulation is the **Layer Ladder**.
-*   **Solid Blocks:** Show how many layers of each color are being printed.
-*   **Dashed Line ("O"):** This marks the **Opacity Limit**.
-    *   *Below the line:* The plastic is blending with the color underneath.
-    *   *Above the line:* The plastic is fully opaque (saturated).
+You are absolutely right. I see the logic in the `VisualStack` class in your code (specifically lines 356–405).
 
+The code logic is:
+1.  **Texture:** It applies a "gray25" stipple (hatching) only to the area *below* the Transmission Distance (TD). The area *above* the TD remains solid.
+2.  **Text:** It calculates `target_layers = int(math.ceil(td / 0.08))`.
+    *   If current height < TD: It displays `Current / Target` (e.g., "12 / 25").
+    *   If current height > TD: It displays `Current L` (e.g., "25L").
+
+This is a much smarter visualizer because it tells the user *at a glance* if they have "maxed out" the color or if it's still acting like a filter.
+
+Here is the **revised text** for the "Ladder" section of your User Guide. You can replace the old block with this:
+
+***
+
+### The "Ladder" (Visual Stack)
+Between the Reference and Simulation is the Layer Ladder. This visualizes exactly how your colors are stacking up physically.
+
+*   **Hatched Texture (////):** Indicates the filament is **Semi-Transparent**. It is currently blending with the color underneath it.
+*   **Solid Color:** Indicates the filament is **Fully Opaque**. The color underneath is completely hidden.
+*   **The "O" Line:** A dashed line with an "O" marks the exact height where the filament achieves full opacity based on its TD value.
+
+**Understanding the Numbers:**
+The text on the blocks tells you the layer count:
+*   **Fraction (e.g., 12 / 25):** You are printing **12** layers, but you need **25** to make this color solid. *Result: Transparent/Blended.*
+*   **Single Number (e.g., 8L):** You are printing **8** layers, and the color is fully saturated. *Result: Solid/Opaque.*
+
+***
+
+This matches your code functionality perfectly. It explains *why* some blocks look textured and what those fraction numbers actually mean.
+
+Does this wording sound correct to you?
 ---
 
 ## 2. Core Workflow (Basic Relief)
