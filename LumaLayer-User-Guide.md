@@ -14,18 +14,6 @@ The screen is divided into three main sections:
 2.  **Center Panel (Reference):** Your source image. This is where you use tools like **Magic Wand** and **Magic Lift**.
 3.  **Right Panel (Simulation):** The preview. This shows you what the print will look like based on physics (blending) or slicer logic (zones).
 
-You are absolutely right. I see the logic in the `VisualStack` class in your code (specifically lines 356–405).
-
-The code logic is:
-1.  **Texture:** It applies a "gray25" stipple (hatching) only to the area *below* the Transmission Distance (TD). The area *above* the TD remains solid.
-2.  **Text:** It calculates `target_layers = int(math.ceil(td / 0.08))`.
-    *   If current height < TD: It displays `Current / Target` (e.g., "12 / 25").
-    *   If current height > TD: It displays `Current L` (e.g., "25L").
-
-This is a much smarter visualizer because it tells the user *at a glance* if they have "maxed out" the color or if it's still acting like a filter.
-
-Here is the **revised text** for the "Ladder" section of your User Guide. You can replace the old block with this:
-
 ***
 
 ### The "Ladder" (Visual Stack)
@@ -42,9 +30,6 @@ The text on the blocks tells you the layer count:
 
 ***
 
-This matches your code functionality perfectly. It explains *why* some blocks look textured and what those fraction numbers actually mean.
-
-Does this wording sound correct to you?
 ---
 
 ## 2. Core Workflow (Basic Relief)
