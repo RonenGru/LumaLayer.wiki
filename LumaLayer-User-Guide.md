@@ -43,9 +43,9 @@ The text on the blocks tells you the layer count:
     *   Use the **TD (Transmissivity)** sliders to tell the software how transparent your plastic is. (See *LumaMeter* section below).
 5.  **Export:** Click **Export STL** to generate the model and the **Save Recipe** button to get the swap instructions.
 
----
+***
 
-## 3. Advanced Tools
+### 3. Advanced Tools
 
 ### **🪄 Magic Lift (Color Pop)**
 This tool allows you to "lift" specific objects (like a red umbrella in a B&W photo) so they print on top of the image.
@@ -62,7 +62,7 @@ Stuck on where to start?
 2.  The AI will analyze the image and place numbered markers (1, 2, 3...) on the dominant color zones.
 3.  Use these numbers as a hint for where to click your Magic Wand or set your layers.
 
----
+***
 
 ### 🧱 Force Solid (Vibrant Mode)
 *Located on every Layer Control (Checkbox)*
@@ -74,7 +74,7 @@ Sometimes, colored filament can look "muddy" or transparent when printed over a 
 *   **When to use:** Perfect for **Cartoons, Logos, Text, and Pop Art**.
 *   **When to skip:** Avoid using this on **Photographs or Portraits**. It removes the subtle blending needed for skin tones and soft shadows.
 
----
+***
 
 ### **🩻 X-Ray Inspector**
 Hover your mouse over the **Simulation Image**.
@@ -90,7 +90,7 @@ If you have built the LumaMeter hardware:
 3.  Insert filament into your device.
 4.  The text will turn **Green** ("Linked") and the active slider will move automatically to match the real-world reading.
 
----
+***
 
 ## 4. Flat Art Studio (Pro Feature)
 *Accessed via Tools -> Flat Art Studio*
@@ -102,7 +102,7 @@ This tool creates multi-color coasters, signs, and logos.
 4.  **Export STLs:** This generates multiple STL files (one for each color).
     *   *Slicer Instruction:* Load all STLs at once into Bambu Studio/PrusaSlicer. When asked, select **"Load as single object with multiple parts."**
 
----
+***
 
 ## 5. Slicer Settings (CRITICAL)
 For the STL to print correctly, your slicer settings **must** match the software:
