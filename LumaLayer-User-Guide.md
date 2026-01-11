@@ -28,7 +28,7 @@ The text on the blocks tells you the layer count:
 *   **Fraction (e.g., 12 / 25):** You are printing **12** layers, but you need **25** to make this color solid. *Result: Transparent/Blended.*
 *   **Single Number (e.g., 8L):** You are printing **8** layers, and the color is fully saturated. *Result: Solid/Opaque.*
 
----
+***
 
 ## 2. Core Workflow (Basic Relief)
 1.  **Load Image:** Click the blue button to import a JPG, PNG, or WebP file.
