@@ -92,7 +92,7 @@ If you have built the LumaMeter hardware:
 
 ***
 
-## 4. Flat Art Studio (Pro Feature)
+### 4. Flat Art Studio (Pro Feature)
 *Accessed via Tools -> Flat Art Studio*
 
 This tool creates multi-color coasters, signs, and logos.
@@ -104,7 +104,7 @@ This tool creates multi-color coasters, signs, and logos.
 
 ***
 
-## 5. Slicer Settings (CRITICAL)
+### 5. Slicer Settings (CRITICAL)
 For the STL to print correctly, your slicer settings **must** match the software:
 *   **Layer Height:** 0.08mm.
 *   **First Layer Height:** 0.16mm.
