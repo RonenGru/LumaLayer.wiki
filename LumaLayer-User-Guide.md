@@ -62,6 +62,20 @@ Stuck on where to start?
 2.  The AI will analyze the image and place numbered markers (1, 2, 3...) on the dominant color zones.
 3.  Use these numbers as a hint for where to click your Magic Wand or set your layers.
 
+---
+
+### 🧱 Force Solid (Vibrant Mode)
+*Located on every Layer Control (Checkbox)*
+
+Sometimes, colored filament can look "muddy" or transparent when printed over a dark background because the physics engine calculates that it should be thin to represent a shadow.
+
+*   **How it works:** When you check the **"Force Solid"** box on a layer, the software overrides the physics engine. It forces that specific color to print at least **4 layers thick (0.32mm)** anywhere it appears in the image.
+*   **The Result:** Colors become bold, opaque, and vibrant, even on dark backgrounds.
+*   **When to use:** Perfect for **Cartoons, Logos, Text, and Pop Art**.
+*   **When to skip:** Avoid using this on **Photographs or Portraits**. It removes the subtle blending needed for skin tones and soft shadows.
+
+---
+
 ### **🩻 X-Ray Inspector**
 Hover your mouse over the **Simulation Image**.
 A status bar at the bottom will tell you:
