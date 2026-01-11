@@ -30,7 +30,7 @@ The text on the blocks tells you the layer count:
 
 ***
 
-## 2. Core Workflow (Basic Relief)
+### 2. Core Workflow (Basic Relief)
 1.  **Load Image:** Click the blue button to import a JPG, PNG, or WebP file.
 2.  **Set Geometry:**
     *   **Print Thickness:** 2.0mm - 3.0mm is standard.
