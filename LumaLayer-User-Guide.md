@@ -6,9 +6,8 @@ Welcome to LumaLayer! This tool is designed to turn 2D images into 3D filament p
 *   **Height = Brightness:** Dark pixels print low. Light pixels print high.
 *   **Blending:** Unlike normal 3D printing, we use thin layers. A 0.2mm layer of Blue is transparent. A 1.0mm layer of Blue is solid. We layer them like watercolors.
 
----
 
-## 1. The Main Interface
+### 1. The Main Interface
 The screen is divided into three main sections:
 1.  **Left Panel (Filament Stack):** This is your palette. Here you define which colors you are printing with.
 2.  **Center Panel (Reference):** Your source image. This is where you use tools like **Magic Wand** and **Magic Lift**.
