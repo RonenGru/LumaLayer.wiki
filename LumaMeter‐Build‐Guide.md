@@ -30,7 +30,7 @@ It measures the **Transmission Distance (TD)** and **Hex Color Code** of any 3D 
 ## 2. 3D Printed Parts
 Download the STL files from the repository here:
     **📂 [Download LumaMeter STL Pack (Zip)](https://github.com/RonenGru/LumaLayer/releases/tag/v2_Hardware)**
-<img width="800" alt="LumaMeter_Exploded_View_For_Wiki" src="https://github.com/user-attachments/assets/c9d0aff9-4d4e-47f8-b490-8c770c538fdd" />
+<img width="1000" alt="LumaMeter_Exploded_View_For_Wiki" src="https://github.com/user-attachments/assets/c9d0aff9-4d4e-47f8-b490-8c770c538fdd" />
 
 *   **Bottom_stl**: The main case.
 *   **Top_stl**: The top cover.
