@@ -30,18 +30,41 @@ The text on the blocks tells you the layer count:
 
 ***
 
-### 2. Core Workflow (Basic Relief)
-1.  **Load Image:** Click the blue button to import a JPG, PNG, or WebP file.
-2.  **Set Geometry:**
-    *   **Print Thickness:** 2.0mm - 3.0mm is standard.
-    *   **Width:** Set your desired print size (e.g., 100mm).
-3.  **Build your Stack:**
-    *   Click **+ Add Filament** to add colors.
-    *   **Order matters:** Darkest colors usually go at the bottom, Lightest at the top.
-4.  **Tune the Sliders:**
-    *   Use the **Start Height** sliders to determine *when* a color starts printing.
-    *   Use the **TD (Transmissivity)** sliders to tell the software how transparent your plastic is. (See *LumaMeter* section below).
-5.  **Export:** Click **Export STL** to generate the model and the **Save Recipe** button to get the swap instructions.
+### 2. Core Workflow
+
+**1. Load Image:**
+Click the blue button to import a **JPG, PNG, or WebP** file.
+
+**2. Set Geometry:**
+*   **Print Thickness:** 2.0mm - 3.0mm is standard for most paintings.
+*   **Width:** Set your desired print size (e.g., 100mm).
+
+**3. Build your Filament Stack:**
+You can build your colors using two methods.
+
+**Method A: The Magic Click (Recommended)**
+Let LumaLayer do the math for you.
+1.  Look at your Reference Image. Find the **Darkest** color.
+2.  **Left-Click** that spot on the image. LumaLayer will add the layer and calculate the start height automatically.
+3.  Repeat this process, clicking progressively **Lighter** colors (Mid-tones, then Highlights).
+4.  *Result:* A full stack generated in seconds.
+
+**Method B: Manual Building (Precision Control)**
+For users who want to build a palette from scratch.
+1.  Click the green **+ Add Filament** button on the left.
+2.  Select your color (or pick from the Library).
+3.  Manually adjust the **Start Height** slider to determine exactly where that color begins to appear in the print depth.
+4.  Repeat for as many colors as you need.
+
+*Tip: You can mix these methods! Start with Magic Click, then manually add a specific highlight color at the top.*
+
+**4. Tune the Sliders:**
+Once your layers are created, tweak them to perfect the look:
+*   **Start Height:** Adjusts when a color begins printing. Lower it to make the color appear "sooner" (covering more area). Raise it to restrict it to just the brightest highlights.
+*   **TD (Transmissivity):** Tells the physics engine how transparent your plastic is. High TD = More transparent (needs to be thicker to hide colors below). Low TD = Opaque.
+
+**5. Export:**
+Click **Export STL** to generate the model and **Save Recipe** to get the text instructions for your printer.
 
 ***
 
