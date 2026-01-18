@@ -68,7 +68,42 @@ Click **Export STL** to generate the model and **Save Recipe** to get the text i
 
 ***
 
-### 3. Advanced Tools
+Here is the complete, formatted Markdown block. You can copy this directly into your User Guide text file or Wiki editor.
+
+***
+
+### 3. Slicer Configuration (Critical)
+
+LumaLayer generates standard STL files, but to achieve the correct color blending, you must configure your slicer (Bambu Studio, Orca, Cura, PrusaSlicer) with these specific settings.
+
+*   **Layer Height:** **0.08mm**
+    *   *This is the most important setting. The physics engine calculates blends based on exactly 0.08mm steps.*
+*   **First Layer Height:** **0.16mm**
+    *   *We use a thicker first layer for better bed adhesion. The software automatically accounts for this offset.*
+*   **Infill:** **100%** (Rectilinear)
+    *   *Do not use standard infill (like 15% gyroid). Filament paintings must be solid plastic to blend light correctly.*
+*   **Top/Bottom Shells:** Set to **999** (or ensure it results in 100% solid infill).
+*   **Supports:** **None**.
+    *   *Filament paintings are flat reliefs and do not require supports.*
+
+#### How to swap colors (Automatic vs. Manual)
+Open the **Recipe Text File** saved with your STL to see the exact layer numbers for color changes.
+
+*   **If you have an AMS/MMU (Automatic):**
+    Simply paint the layers in your slicer using the layer height/color painting tool. The printer will handle the swaps automatically.
+
+*   **If you have a Standard Printer (Manual):**
+    **No AMS? No problem.** You can do this on *any* printer (Ender, Anycubic, etc.).
+    1.  In your slicer (Cura/PrusaSlicer), use the "Post Processing" or "Color Change" feature to insert a **Pause** or **Filament Change (M600)** command at the start of the specific layer.
+    2.  The printer will pause printing at that height and park the head.
+    3.  You manually unload the old color, load the new one, and press Resume.
+    4.  *Result:* A perfect multi-color print with zero expensive hardware required!
+
+***
+
+*(Note: Don't forget to renumber your subsequent sections! "Advanced Tools" becomes Section 4, "LumaMeter" becomes Section 5, etc.)*
+
+### 4. Advanced Tools
 
 ### **🪄 Magic Lift (Color Pop)**
 This tool allows you to "lift" specific objects (like a red umbrella in a B&W photo) so they print on top of the image.
@@ -115,7 +150,7 @@ If you have built the LumaMeter hardware:
 
 ***
 
-### 4. Flat Art Studio (Pro Feature)
+### 5. Flat Art Studio (Pro Feature)
 *Accessed via Tools -> Flat Art Studio*
 
 This tool creates multi-color coasters, signs, and logos.
@@ -127,7 +162,7 @@ This tool creates multi-color coasters, signs, and logos.
 
 ***
 
-### 5. Slicer Settings (CRITICAL)
+### 6. Slicer Settings (CRITICAL)
 For the STL to print correctly, your slicer settings **must** match the software:
 *   **Layer Height:** 0.08mm.
 *   **First Layer Height:** 0.16mm.
