@@ -68,10 +68,6 @@ Click **Export STL** to generate the model and **Save Recipe** to get the text i
 
 ***
 
-Here is the complete, formatted Markdown block. You can copy this directly into your User Guide text file or Wiki editor.
-
-***
-
 ### 3. Slicer Configuration (Critical)
 
 LumaLayer generates standard STL files, but to achieve the correct color blending, you must configure your slicer (Bambu Studio, Orca, Cura, PrusaSlicer) with these specific settings.
@@ -100,8 +96,6 @@ Open the **Recipe Text File** saved with your STL to see the exact layer numbers
     4.  *Result:* A perfect multi-color print with zero expensive hardware required!
 
 ***
-
-*(Note: Don't forget to renumber your subsequent sections! "Advanced Tools" becomes Section 4, "LumaMeter" becomes Section 5, etc.)*
 
 ### 4. Advanced Tools
 
