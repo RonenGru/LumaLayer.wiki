@@ -9,4 +9,4 @@ Learn how to use LumaLayer, Magic Lift, and Flat Art Studio.
 Instructions, Bill of Materials, and Wiring Diagrams for building the hardware sensor.
 
 ---
-*Need more help? Join the [Discord Community](YOUR_DISCORD_LINK).*
+*Need more help? Join the [Discord Community](https://discord.gg/RNgHYxhQff).*
