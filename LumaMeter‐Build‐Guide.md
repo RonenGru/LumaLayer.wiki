@@ -25,6 +25,23 @@ It measures the **Transmission Distance (TD)** and **Hex Color Code** of any 3D 
 | **Wires** | 26AWG Wire or DuPont Cables | `Silicone Wire 26AWG` |
 | **Misc** | Heat Shrink, M3 Screws (x4) | |
 
+### ⚠️ Critical Part Notes (Check before buying!)
+
+To ensure the components fit the 3D Printed Housing, please try to match these specific footprints:
+
+**1. Color Sensor (TCS34725)**
+The housing is designed for the standard **Dual Hole** board style.
+*   **Reference Link:** [See this example on Amazon](https://www.amazon.ca/dp/B0CW9PQPYX)
+*   *Note: Ensure your board has the mounting holes in the corners as shown in the reference.*
+
+**2. OLED Display (0.91")**
+The housing fits the standard 4-pin I2C module.
+*   **Reference Link:** [See this example on Amazon](https://www.amazon.ca/dp/B085NHJYBV)
+*   **⚡ IMPORTANT:** Check your Pin Order!
+    *   Some displays are **GND - VCC**.
+    *   Some displays are **VCC - GND**.
+    *   *Both will work, but you MUST wire them according to the labels on YOUR board, not just from memory.*
+
 ---
 
 ## 2. 3D Printed Parts
