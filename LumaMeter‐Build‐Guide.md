@@ -89,6 +89,49 @@ We use standard I2C connections.
 
 ---
 
+### Wiring Diagram (Visual)
+
+```mermaid
+graph TD
+    subgraph POWER
+    VCC[3.3V Rail] --- ESP32_3V3[ESP32 3V3]
+    GND[Ground Rail] --- ESP32_GND[ESP32 GND]
+    end
+
+    subgraph I2C_BUS
+    SDA[SDA Line] --- ESP32_21[GPIO 21]
+    SCL[SCL Line] --- ESP32_22[GPIO 22]
+    end
+
+    subgraph COMPONENTS
+    OLED[0.91 OLED]
+    SENSOR[TCS34725 Sensor]
+    LED_TOP[Top LED]
+    LED_BOT[Bot LED]
+    R1[Resistor]
+    R2[Resistor]
+    end
+
+    %% Connections
+    ESP32_3V3 --> OLED
+    ESP32_3V3 --> SENSOR
+    
+    ESP32_GND --> OLED
+    ESP32_GND --> SENSOR
+    ESP32_GND --> LED_TOP
+    ESP32_GND --> LED_BOT
+
+    ESP32_21 --> OLED
+    ESP32_21 --> SENSOR
+    
+    ESP32_22 --> OLED
+    ESP32_22 --> SENSOR
+
+    %% LED Logic
+    ESP32_D4[GPIO 4] --> R1 --> LED_TOP
+    ESP32_D5[GPIO 5] --> R2 --> LED_BOT
+```
+
 ## 4. Firmware Installation (The Easy Way)
 You do not need to install Arduino IDE!
 
