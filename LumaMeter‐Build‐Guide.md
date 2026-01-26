@@ -134,7 +134,7 @@ graph TD
 
 ### 📝 Step-by-Step Wiring Instructions
 
-Follow these steps to wire your LumaMeter. We recommend using **Red** wire for Power (3.3V), **Black** for Ground, and other colors for Data/Signal.
+Follow these steps to wire your LumaMeter. I recommend using **Red** wire for Power (3.3V), **Black** for Ground, and other colors for Data/Signal.
 
 #### 1. Power Distribution (The Rails)
 The ESP32 needs to power both the Screen and the Sensor.
