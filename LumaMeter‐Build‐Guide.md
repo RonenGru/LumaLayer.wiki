@@ -106,30 +106,28 @@ graph TD
     subgraph COMPONENTS
     OLED[0.91 OLED]
     SENSOR[TCS34725 Sensor]
-    LED_TOP[Top LED]
-    LED_BOT[Bot LED]
+    LED_TOP[Top LED (5mm)]
     R1[Resistor]
-    R2[Resistor]
     end
 
-    %% Connections
+    %% Power Connections
     ESP32_3V3 --> OLED
     ESP32_3V3 --> SENSOR
     
     ESP32_GND --> OLED
     ESP32_GND --> SENSOR
     ESP32_GND --> LED_TOP
-    ESP32_GND --> LED_BOT
 
+    %% Data Connections
     ESP32_21 --> OLED
     ESP32_21 --> SENSOR
     
     ESP32_22 --> OLED
     ESP32_22 --> SENSOR
 
-    %% LED Logic
+    %% Control Logic
     ESP32_D4[GPIO 4] --> R1 --> LED_TOP
-    ESP32_D5[GPIO 5] --> R2 --> LED_BOT
+    ESP32_D5[GPIO 5] --> SENSOR
 ```
 
 ## 4. Firmware Installation (The Easy Way)
