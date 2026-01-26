@@ -106,7 +106,7 @@ graph TD
     subgraph COMPONENTS
     OLED[0.91 OLED]
     SENSOR[TCS34725 Sensor]
-    LED_TOP[Top LED (5mm)]
+    LED_TOP["Top LED (5mm)"]
     R1[Resistor]
     end
 
