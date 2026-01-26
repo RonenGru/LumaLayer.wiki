@@ -130,8 +130,6 @@ graph TD
     ESP32_D5[GPIO 5] --> SENSOR
 ```
 
-It is absolutely **not redundant**. In fact, it is the standard for good documentation.
-
 ***
 
 ### 📝 Step-by-Step Wiring Instructions
