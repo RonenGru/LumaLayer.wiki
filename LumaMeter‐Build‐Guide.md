@@ -146,7 +146,7 @@ The Screen and Sensor share the same data lines (this is called "Daisy Chaining"
 *   **SDA (Data):** Connect **Pin D21** on the ESP32 to the **SDA pin** on the OLED and the **SDA pin** on the Sensor.
 *   **SCL (Clock):** Connect **Pin D22** on the ESP32 to the **SCL pin** on the OLED and the **SCL pin** on the Sensor.
 
-### 3. The Light Sources (Transmission vs. Reflection)
+#### 3. The Light Sources (Transmission vs. Reflection)
 
 *   **Top LED (Transmission):**
     This is the separate 5mm LED that sits at the top of the tower.
