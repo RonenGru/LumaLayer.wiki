@@ -130,6 +130,39 @@ graph TD
     ESP32_D5[GPIO 5] --> SENSOR
 ```
 
+It is absolutely **not redundant**. In fact, it is the standard for good documentation.
+
+***
+
+### 📝 Step-by-Step Wiring Instructions
+
+Follow these steps to wire your LumaMeter. We recommend using **Red** wire for Power (3.3V), **Black** for Ground, and other colors for Data/Signal.
+
+#### 1. Power Distribution (The Rails)
+The ESP32 needs to power both the Screen and the Sensor.
+*   **3.3V:** Connect the **3V3 pin** on the ESP32 to the **VCC/Vin pins** on BOTH the OLED and the Sensor.
+*   **Ground:** Connect the **GND pin** on the ESP32 to the **GND pins** on BOTH the OLED and the Sensor.
+
+#### 2. Data Connection (I2C Bus)
+The Screen and Sensor share the same data lines (this is called "Daisy Chaining").
+*   **SDA (Data):** Connect **Pin D21** on the ESP32 to the **SDA pin** on the OLED and the **SDA pin** on the Sensor.
+*   **SCL (Clock):** Connect **Pin D22** on the ESP32 to the **SCL pin** on the OLED and the **SCL pin** on the Sensor.
+
+### 3. The Light Sources (Transmission vs. Reflection)
+
+*   **Top LED (Transmission):**
+    This is the separate 5mm LED that sits at the top of the tower.
+    *   Connect the **Positive (Long Leg)** to a **100Ω Resistor**.
+    *   Connect the other end of the resistor to **Pin D4**.
+    *   Connect the **Negative (Short Leg)** to **Ground**.
+
+*   **Bottom LED (Reflection):**
+    This uses the tiny LED already built onto the TCS34725 Sensor board.
+    *   Simply connect **Pin D5** on the ESP32 to the pin labeled **LED** on the Sensor Board.
+    *   *(Note: No extra resistor is needed here; the board handles it).*
+
+***
+
 ## 4. Firmware Installation (The Easy Way)
 You do not need to install Arduino IDE!
 
