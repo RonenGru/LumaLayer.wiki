@@ -23,6 +23,7 @@ It measures the **Transmission Distance (TD)** and **Hex Color Code** of any 3D 
 | **Resistor** | 100 Ohm or 220 Ohm | `100 Ohm Resistor` |
 | **Perfboard** | 70x90mm Prototyping Board | `Double Sided PCB Prototype Board` |
 | **Wires** | 26AWG Wire or DuPont Cables | `Silicone Wire 26AWG` |
+| **Female Headers** | 2.54mm pitch (2x 15-pin) | 2.54mm Female Header Pins |
 | **Misc** | Heat Shrink, M3 Screws (x4) | |
 
 ### ⚠️ Critical Part Notes (Check before buying!)
@@ -41,6 +42,8 @@ The housing fits the standard 4-pin I2C module.
     *   Some displays are **GND - VCC**.
     *   Some displays are **VCC - GND**.
     *   *Both will work, but you MUST wire them according to the labels on YOUR board, not just from memory.*
+
+**3.Note on ESP32 Mounting:** To ensure the USB port aligns perfectly with the 3D-printed case, do not solder the ESP32 directly to the perfboard. Instead, solder **female headers** to the perfboard and plug the ESP32 into them. This provides the necessary height for the USB cutout.
 
 ---
 
