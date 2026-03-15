@@ -36,13 +36,13 @@ Located in the Sidebar under the **"Cookie Cutter"** and **"Text Overlay"** tabs
 
 This module turns your art into a finished product.
 
-> #### **🧩 The Puzzle Factory**
-> Turn your art into a fully interlocking 3D Jigsaw Puzzle.
-> 1.  **Grid Size:** Adjust the number of pieces (e.g., 5x5).
-> 2.  **Tolerance (Gap):** This is the physical gap between pieces. 0.20mm is standard. If pieces are too tight, increase this to 0.25mm.
-> 3.  **Export Puzzle STLs:** Generates a **single STL file** containing all the interlocking pieces.
-> 
-> *   **💡 Pro Tip:** If you want to print pieces one at a time or rearrange them on your bed, open the file in your slicer (Bambu Studio, Orca, PrusaSlicer), right-click the model, and select **"Split to Objects."** This will allow you to move every piece individually while keeping them all in one project.
+#### **🧩 The Puzzle Factory**
+ Turn your art into a fully interlocking 3D Jigsaw Puzzle.
+ 1.  **Grid Size:** Adjust the number of pieces (e.g., 5x5).
+ 2.  **Tolerance (Gap):** This is the physical gap between pieces. 0.20mm is standard. If pieces are too tight, increase this to 0.25mm.
+ 3.  **Export Puzzle STLs:** Generates a **single STL file** containing all the interlocking pieces.
+ 
+ *   **💡 Pro Tip:** If you want to print pieces one at a time or rearrange them on your bed, open the file in your slicer (Bambu Studio, Orca, PrusaSlicer), right-click the model, and select **"Split to Objects."** This will allow you to move every piece individually while keeping them all in one project.
 
 ***
 
