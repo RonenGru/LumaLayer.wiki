@@ -182,12 +182,13 @@ You do not need to install Arduino IDE!
 4.  Select your device port.
 5.  *Tip: If it fails to connect, hold the **BOOT** button on the ESP32 while clicking Install.*
 
-### **Connecting to WiFi**
-1.  After flashing, the LumaMeter screen will say: **"Connect to: LumaMeter_Setup"**.
-2.  Use your phone to connect to that WiFi Hotspot.
-3.  A configuration page will pop up automatically.
-4.  Select your Home WiFi network and enter your password.
-5.  The device will reboot and show **"READY"**.
+### **Connecting to WiFi (Smartphone Method Recommended)**
+After flashing, the LumaMeter screen will say: **"Connect to: LumaMeter_Setup"**.
+ 1.  **Use your Smartphone:** Scan for WiFi networks and select `LumaMeter_Setup`.
+ 2.  **Notification:** Most phones will show a "Sign in to network" notification. Tap it to open the setup page.
+ 3.  **Manual Entry:** If no popup appears, open your phone's browser and go to `192.168.4.1`.
+ 4.  **Configure:** Click "Configure WiFi," select your home network, and enter your password.
+ 5.  **Status:** Once saved, the device will reboot. When it shows **"READY"** on the OLED, it is successfully linked to your network.
 
 ---
 
