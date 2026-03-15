@@ -193,9 +193,9 @@ After flashing, the LumaMeter screen will say: **"Connect to: LumaMeter_Setup"**
 ---
 
 ## 5. Using with LumaLayer
-1.  Open **LumaLayer** on your PC.
-2.  Click the toggle **"🔴 Link LumaMeter"**.
-3.  Insert filament into the slot.
-4.  Watch the sliders move automatically!
-
+ 1.  Open **LumaLayer** on your PC.
+ 2.  Toggle **"🔴 Link LumaMeter"** ON. (The status should turn green).
+ 3.  **Insert Filament:** Slide your filament into the slot.
+ 4.  **Auto-Sync:** The device will take a high-precision 300ms reading and "Push" the data to the app once.
+ 5.  **Re-measuring:** To take a new reading, simply remove the filament and re-insert it.
 ***
