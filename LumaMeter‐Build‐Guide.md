@@ -166,10 +166,10 @@ The Screen and Sensor share the same data lines (this is called "Daisy Chaining"
 ### 3.5 Critical Assembly Note: Light Leaks
 The most common hardware failure isn't the wiring; it's **Light Leaks**. If light from the room gets into the sensor, or if the top LED light "bypasses" the filament, the TD math will be wrong.
 
-> ### **⚠️ Assembly Tip: Prevent Light Leaks**
-> For accurate TD readings, the sensor must **only** see light passing *through* the filament.
-> *   **Black Filament:** Ensure the housing is printed in **Solid Black PLA**. (Avoid "Galaxy Black" or translucent blacks).
-> *   **Electrical Tape:** If you see any light "bleeding" through the plastic walls, line the inside of the sensor chamber with a small piece of black electrical tape.
+### **⚠️ Assembly Tip: Prevent Light Leaks**
+ For accurate TD readings, the sensor must **only** see light passing *through* the filament.
+ *   **Black Filament:** Ensure the housing is printed in **Solid Black PLA**. (Avoid "Galaxy Black" or translucent blacks).
+ *   **Electrical Tape:** If you see any light "bleeding" through the plastic walls, line the inside of the sensor chamber with a small piece of black electrical tape.
 
 ***
 
