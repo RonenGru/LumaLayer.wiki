@@ -1,166 +1,115 @@
-# 📘 LumaLayer User Guide
+# 📘 LumaLayer User Guide (v1.2)
 
-Welcome to LumaLayer! This tool is designed to turn 2D images into 3D filament paintings. This guide will walk you through the interface and the advanced features.
+Welcome to LumaLayer! This tool is designed to turn 2D images into 3D filament paintings and unique physical products. This guide will walk you through the interface and the advanced merchandise features.
 
 ### **Key Concepts**
 *   **Height = Brightness:** Dark pixels print low. Light pixels print high.
-*   **Blending:** Unlike normal 3D printing, we use thin layers. A 0.2mm layer of Blue is transparent. A 1.0mm layer of Blue is solid. We layer them like watercolors.
+*   **Blending:** We use very thin layers (0.08mm). By stacking different colors, we can predict exactly how they blend to create new shades based on the **Beer-Lambert Law** of light physics.
+*   **Merchandise Factory:** LumaLayer isn't just for making plates; it generates ready-to-sell products like **interlocking puzzles** and **packaging**.
 
 ***
 
 ### 1. The Main Interface
 The screen is divided into three main sections:
-1.  **Left Panel (Filament Stack):** This is your palette. Here you define which colors you are printing with.
-2.  **Center Panel (Reference):** Your source image. This is where you use tools like **Magic Wand** and **Magic Lift**.
-3.  **Right Panel (Simulation):** The preview. This shows you what the print will look like based on physics (blending) or slicer logic (zones).
+1.  **Left Panel (Filament Stack):** Your palette. Define your colors and TD values here.
+2.  **Center Panel (Reference):** Your source image. Use the **Magic Wand**, **Personalization Tools**, and **Zoom** here.
+3.  **Right Panel (Simulation):** The preview. This shows you a physics-based simulation of how the final plastic object will look.
+
+**💡 Pro Tip for Laptop Users:**
+If the text is too small on your screen, use **View > Zoom** in the top menu to scale the interface (125% - 150% is recommended for High-DPI laptops).
 
 ***
 
-### The "Ladder" (Visual Stack)
-Between the Reference and Simulation is the Layer Ladder. This visualizes exactly how your colors are stacking up physically.
+### 2. Personalization Suite (Pro Feature)
 
-*   **Hatched Texture (////):** Indicates the filament is **Semi-Transparent**. It is currently blending with the color underneath it.
-*   **Solid Color:** Indicates the filament is **Fully Opaque**. The color underneath is completely hidden.
-*   **The "O" Line:** A dashed line with an "O" marks the exact height where the filament achieves full opacity based on its TD value.
+Located in the Sidebar under the **"Cookie Cutter"** and **"Text Overlay"** tabs.
 
-**Understanding the Numbers:**
-The text on the blocks tells you the layer count:
-*   **Fraction (e.g., 12 / 25):** You are printing **12** layers, but you need **25** to make this color solid. *Result: Transparent/Blended.*
-*   **Single Number (e.g., 8L):** You are printing **8** layers, and the color is fully saturated. *Result: Solid/Opaque.*
+*   **Cookie Cutter (Shaping):** Change the silhouette of your print. Choose from Circles, Hearts, Stars, or Rounded Rectangles.
+*   **Keychain Loop:** Check the "Add Keychain Loop" box to automatically add a reinforced 3D loop to the top of your object. Use the position sliders to place it anywhere on the edge.
+*   **Text Overlay:** Add text directly to the 3D model. 
+    *   **Resolution Independent:** Text stays crisp and scales perfectly regardless of image resolution.
+    *   **Custom Fonts:** Click the folder icon [📁] to load any `.ttf` or `.otf` file from your computer.
 
 ***
 
-### 2. Core Workflow
+### 3. The Merchandise Factory (Pro Feature)
 
-**1. Load Image:**
-Click the blue button to import a **JPG, PNG, or WebP** file.
+This module turns your art into a finished product.
 
-**2. Set Geometry:**
-*   **Print Thickness:** 2.0mm - 3.0mm is standard for most paintings.
-*   **Width:** Set your desired print size (e.g., 100mm).
-
-**3. Build your Filament Stack:**
-You can build your colors using two methods.
-
-**Method A: The Magic Click (Recommended)**
-Let LumaLayer do the math for you.
-1.  Look at your Reference Image. Find the **Darkest** color.
-2.  **Left-Click** that spot on the image. LumaLayer will add the layer and calculate the start height automatically.
-3.  Repeat this process, clicking progressively **Lighter** colors (Mid-tones, then Highlights).
-4.  *Result:* A full stack generated in seconds.
-
-**Method B: Manual Building (Precision Control)**
-For users who want to build a palette from scratch.
-1.  Click the green **+ Add Filament** button on the left.
-2.  Select your color (or pick from the Library).
-3.  Manually adjust the **Start Height** slider to determine exactly where that color begins to appear in the print depth.
-4.  Repeat for as many colors as you need.
-
-*Tip: You can mix these methods! Start with Magic Click, then manually add a specific highlight color at the top.*
-
-**4. Tune the Sliders:**
-Once your layers are created, tweak them to perfect the look:
-*   **Start Height:** Adjusts when a color begins printing. Lower it to make the color appear "sooner" (covering more area). Raise it to restrict it to just the brightest highlights.
-*   **TD (Transmissivity):** Tells the physics engine how transparent your plastic is. High TD = More transparent (needs to be thicker to hide colors below). Low TD = Opaque.
-
-**5. Export:**
-Click **Export STL** to generate the model and **Save Recipe** to get the text instructions for your printer.
+> #### **🧩 The Puzzle Factory**
+> Turn your art into a fully interlocking 3D Jigsaw Puzzle.
+> 1.  **Grid Size:** Adjust the number of pieces (e.g., 5x5).
+> 2.  **Tolerance (Gap):** This is the physical gap between pieces. 0.20mm is standard. If pieces are too tight, increase this to 0.25mm.
+> 3.  **Export Puzzle STLs:** Generates a **single STL file** containing all the interlocking pieces.
+> 
+> *   **💡 Pro Tip:** If you want to print pieces one at a time or rearrange them on your bed, open the file in your slicer (Bambu Studio, Orca, PrusaSlicer), right-click the model, and select **"Split to Objects."** This will allow you to move every piece individually while keeping them all in one project.
 
 ***
 
-### 3. Slicer Configuration (Critical)
+#### **🖼️ Assembly Mats**
+Creates a dedicated tray to help assemble and display your puzzle.
+*   **Full Inlay Mode:** Includes raised ridges that trace the jigsaw pattern. Great for stability and beginners.
+*   **Border Only Mode:** A clean outer frame with a solid floor. Provides stability without giving away the puzzle solution.
 
-LumaLayer generates standard STL files, but to achieve the correct color blending, you must configure your slicer (Bambu Studio, Orca, Cura, PrusaSlicer) with these specific settings.
+#### **📦 LumaBox Generator**
+Generates custom-fitted, sliding-lid packaging.
+*   **Automatic Scaling:** The Tray and Lid are automatically calculated to fit your specific puzzle or painting.
+*   **Custom Lid:** The lid automatically features an embossed version of your artwork and text, creating a professional retail look.
+
+***
+
+### 4. Hardware Integration (LumaMeter v3.0)
+
+LumaLayer integrates wirelessly with the **LumaMeter** hardware sensor.
+
+1.  **WiFi Link:** Toggle "Link LumaMeter" ON. 
+2.  **Calibration:** Insert your filament into the device. The sensor will take a high-precision 300ms reading.
+3.  **Instant Sync:** The TD value and the estimated RGB color will fly wirelessly into the LumaLayer sidebar. 
+
+*If your device is not connected to WiFi, follow the mobile-setup instructions on our [Firmware Installer Page](flash.html).*
+
+***
+
+### 5. Advanced Art Tools
+
+#### **🪄 Magic Lift (Subject Isolation)**
+"Lift" specific objects (like a red umbrella in a B&W photo) so they print at a higher Z-height.
+1.  Toggle **"Edit Mask"** ON.
+2.  **Left Click** on the object to mask it (turns Green). **Right Click** to add missed spots.
+3.  Adjust **"Lift"** slider to physically raise the object's geometry.
+
+#### **🧱 Force Solid (Vibrant Mode)**
+*Located on every Layer Control (Checkbox)*
+Check this box to bypass the blending physics for a specific color.
+*   **How it works:** It forces that specific color to print with at least **5 layers of thickness (0.40mm)**.
+*   **When to use:** Crucial for **Text, Frames, and Logos** where you want pure, opaque color without shadows bleeding through from below.
+
+***
+
+### 6. Slicer Configuration (CRITICAL)
+
+To get the correct results, your slicer (Bambu Studio, Orca, Cura, PrusaSlicer) **must** use these settings:
 
 *   **Layer Height:** **0.08mm**
-    *   *This is the most important setting. The physics engine calculates blends based on exactly 0.08mm steps.*
 *   **First Layer Height:** **0.16mm**
-    *   *We use a thicker first layer for better bed adhesion. The software automatically accounts for this offset.*
-*   **Infill:** **100%** (Rectilinear)
-    *   *Do not use standard infill (like 15% gyroid). Filament paintings must be solid plastic to blend light correctly.*
-*   **Top/Bottom Shells:** Set to **999** (or ensure it results in 100% solid infill).
-*   **Supports:** **None**.
-    *   *Filament paintings are flat reliefs and do not require supports.*
+*   **Infill:** **100% (Rectilinear)**. 
+*   **Bottom/Top Shells:** Set to **4 or more**. (This ensures the print is solid plastic with no internal air gaps).
+*   **Walls:** **1 or 2** is sufficient.
 
-#### How to swap colors (Automatic vs. Manual)
-Open the **Recipe Text File** saved with your STL to see the exact layer numbers for color changes.
-
-*   **If you have an AMS/MMU (Automatic):**
-    Simply paint the layers in your slicer using the layer height/color painting tool. The printer will handle the swaps automatically.
-
-*   **If you have a Standard Printer (Manual):**
-    **No AMS? No problem.** You can do this on *any* printer (Ender, Anycubic, etc.).
-    1.  In your slicer (Cura/PrusaSlicer), use the "Post Processing" or "Color Change" feature to insert a **Pause** or **Filament Change (M600)** command at the start of the specific layer.
-    2.  The printer will pause printing at that height and park the head.
-    3.  You manually unload the old color, load the new one, and press Resume.
-    4.  *Result:* A perfect multi-color print with zero expensive hardware required!
+#### **How to use the "Recipe"**
+When you save your art, LumaLayer generates a **Recipe (HTML/Text)**. 
+1.  Open the Recipe file.
+2.  It will tell you exactly which layer number to swap your filaments (e.g., *Layer 18: Swap to Red*).
+3.  In your slicer, right-click the layer slider and select **"Add Pause"** or **"Change Filament"** at those specific numbers.
 
 ***
 
-### 4. Advanced Tools
+### 7. Support & Community
+LumaLayer is built for creators. If you need help or want to show off your prints:
 
-### **🪄 Magic Lift (Color Pop)**
-This tool allows you to "lift" specific objects (like a red umbrella in a B&W photo) so they print on top of the image.
-1.  Toggle **"Lift"** ON (above the Reference Image).
-2.  **Left Click** on the object you want to lift. It will turn **Green** (Mask).
-3.  **Right Click** on missed spots to add them to the mask.
-4.  Adjust the **"Rng" (Range)** slider to refine the selection.
-5.  Adjust the **"Lift"** slider (e.g., +1.0mm) to physically raise that object.
-6.  *Tip: Add a specific filament color at the top of your stack to color ONLY the lifted object.*
-
-### **🤖 Auto-Guide (AI Helper)**
-Stuck on where to start?
-1.  Toggle **"Guide"** ON.
-2.  The AI will analyze the image and place numbered markers (1, 2, 3...) on the dominant color zones.
-3.  Use these numbers as a hint for where to click your Magic Wand or set your layers.
+*   **Discord:** [Join the Community](https://discord.gg/RNgHYxhQff)
+*   **Tutorials:** [Watch on YouTube](https://www.youtube.com/@CreatewithTech)
+*   **Ko-Fi:** [Support the Project / Get Pro](https://ko-fi.com/createwithtech)
 
 ***
-
-### 🧱 Force Solid (Vibrant Mode)
-*Located on every Layer Control (Checkbox)*
-
-Sometimes, colored filament can look "muddy" or transparent when printed over a dark background because the physics engine calculates that it should be thin to represent a shadow.
-
-*   **How it works:** When you check the **"Force Solid"** box on a layer, the software overrides the physics engine. It forces that specific color to print at least **4 layers thick (0.32mm)** anywhere it appears in the image.
-*   **The Result:** Colors become bold, opaque, and vibrant, even on dark backgrounds.
-*   **When to use:** Perfect for **Cartoons, Logos, Text, and Pop Art**.
-*   **When to skip:** Avoid using this on **Photographs or Portraits**. It removes the subtle blending needed for skin tones and soft shadows.
-
-***
-
-### **🩻 X-Ray Inspector**
-Hover your mouse over the **Simulation Image**.
-A status bar at the bottom will tell you:
-*   Exact Height (mm).
-*   Which Filament is active.
-*   **Opacity Warning:** If a layer is too thin, it will say "⚠️ Transparent" or "⚠️ Blending."
-
-### **🔌 LumaMeter Integration**
-If you have built the LumaMeter hardware:
-1.  Toggle **"Link LumaMeter"** ON.
-2.  The status text will turn **Orange** ("Listening...").
-3.  Insert filament into your device.
-4.  The text will turn **Green** ("Linked") and the active slider will move automatically to match the real-world reading.
-
-***
-
-### 5. Flat Art Studio (Pro Feature)
-*Accessed via Tools -> Flat Art Studio*
-
-This tool creates multi-color coasters, signs, and logos.
-1.  **Generate Preview:** The AI reduces your image to 2-8 solid colors.
-2.  **Denoise:** Use this slider to remove tiny specks or noise.
-3.  **Glass Front:** Check this to add a clear layer at the bottom (glossy finish).
-4.  **Export STLs:** This generates multiple STL files (one for each color).
-    *   *Slicer Instruction:* Load all STLs at once into Bambu Studio/PrusaSlicer. When asked, select **"Load as single object with multiple parts."**
-
-***
-
-### 6. Slicer Settings (CRITICAL)
-For the STL to print correctly, your slicer settings **must** match the software:
-*   **Layer Height:** 0.08mm.
-*   **First Layer Height:** 0.16mm.
-*   **Infill:** 100% (Rectilinear).
-*   **Walls:** 1 Wall is usually sufficient for relief art.
-
-***
+*Guide Version: 1.2 | Last Updated: March 2026*
