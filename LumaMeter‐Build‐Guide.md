@@ -21,7 +21,7 @@ It measures the **Transmission Distance (TD)** and **Hex Color Code** of any 3D 
 | **Display** | 0.91" OLED Screen (I2C) | `0.91 OLED I2C 128x32` |
 | **LED** | 5mm White LED (Clear Lens) | `5mm White LED Clear` |
 | **Resistor** | 100 Ohm or 220 Ohm | `100 Ohm Resistor` |
-|*   **Pro Tip:** Use **100 Ohm** for the best results. A 220 Ohm resistor makes the LED slightly dimmer, which can make it harder to read dark/dense filaments like Charcoal or Deep Navy.|
+| **Pro Tip:** Use **100 Ohm** for the best results. A 220 Ohm resistor makes the LED slightly dimmer, which can make it harder to read dark/dense filaments like Charcoal or Deep Navy.|
 | **Perfboard** | 70x90mm Prototyping Board | `Double Sided PCB Prototype Board` |
 | **Wires** | 26AWG Wire or DuPont Cables | `Silicone Wire 26AWG` |
 | **Female Headers** | 2.54mm pitch (2x 15-pin) | 2.54mm Female Header Pins |
