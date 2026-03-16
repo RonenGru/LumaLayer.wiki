@@ -66,7 +66,7 @@ LumaLayer integrates wirelessly with the **LumaMeter** hardware sensor.
 2.  **Calibration:** Insert your filament into the device. The sensor will take a high-precision 300ms reading.
 3.  **Instant Sync:** The TD value and the estimated RGB color will fly wirelessly into the LumaLayer sidebar. 
 
-*If your device is not connected to WiFi, follow the mobile-setup instructions on our [Firmware Installer Page](flash.html).*
+*If your device is not connected to WiFi, follow the mobile-setup instructions on our [Firmware Installer Page](https://ronengru.github.io/LumaLayer/flash.html).*
 
 ***
 
