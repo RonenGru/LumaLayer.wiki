@@ -26,14 +26,14 @@ LumaLayer Pro features a **Collapsible Sidebar Accordion** [1]. Click the **`▶
 
 ### 2. Personalization & Shaping (Pro Feature)
 
-Located in the Sidebar under the **"Cookie Cutter (Shaping)"** and **"Text Overlay"** tabs [1].
+Located in the Sidebar under the **"Cookie Cutter (Shaping)"** and **"Text Overlay"** tabs.
 
 *   **Cookie Cutter (Shaping):** Change the silhouette of your print. Choose from Circles, Hearts, Stars, Ovals, or Rounded Rectangles.
 *   **Keychain Loop:** Check the "Add Keychain Loop" box to automatically add a reinforced 3D loop to the top of your object. Use the position sliders to place it anywhere on the edge.
 *   **Text Overlay:** Add text directly to the 3D model. 
     *   **Resolution Independent:** Text stays crisp and scales perfectly regardless of image resolution.
     *   **Custom Fonts:** Click the folder icon [📁] to load any `.ttf` or `.otf` file from your computer.
-    *   **Dilation Outline Buffer:** When exporting dithered prints, LumaLayer automatically applies a 1-pixel safety buffer around your text. This prevents dither dots from printing inside the notches of letters (such as inside a "V" or "A") and prevents them from fusing together during slicing [1].
+    *   **Dilation Outline Buffer:** When exporting dithered prints, LumaLayer automatically applies a 1-pixel safety buffer around your text. This prevents dither dots from printing inside the notches of letters (such as inside a "V" or "A") and prevents them from fusing together during slicing.
 
 ***
 
@@ -42,15 +42,15 @@ Located in the Sidebar under the **"Cookie Cutter (Shaping)"** and **"Text Overl
 Located in the top menu under **Tools > LumaMix Studio...**. This engine allows you to print full-color photographs using multi-material hardware (like the Bambu Lab AMS).
 
 *   **🎨 Multi-Mask Painting Workflow:** You can literally paint different parts of your image to print in different physical colors [1]. 
-    1. In the main LumaLayer window, click **`+ New Mask`** inside the Color Masks panel to create a new paint layer, assign a color swatch, and select it [1].
-    2. Use the **Brush**, **Eraser**, or **Magic Wand** to paint specific regions of your reference image (e.g., painting the dog's shirt orange, and the background blue) [1]. 
-    3. Click **`+ New Mask`** again to add more layers and paint other sections [1]. 
-    4. When you open LumaMix, these painted regions will automatically render as distinct dithered colors and export as pre-aligned multi-material parts inside your 3MF package [1]!
+    1. In the main LumaLayer window, click **`+ New Mask`** inside the Color Masks panel to create a new paint layer, assign a color swatch, and select it.
+    2. Use the **Brush**, **Eraser**, or **Magic Wand** to paint specific regions of your reference image (e.g., painting the dog's shirt orange, and the background blue). 
+    3. Click **`+ New Mask`** again to add more layers and paint other sections. 
+    4. When you open LumaMix, these painted regions will automatically render as distinct dithered colors and export as pre-aligned multi-material parts inside your 3MF package!
 *   **Dither Engines:** Choose between **Floyd-Steinberg** (for traditional, high-frequency dot dithering) and **Riemersma (Organic)** (which uses a space-filling Hilbert curve to eliminate directional artifacts).
 *   **Brightness & Contrast Sliders:** Adjust the dynamic range of your dither preview in real-time.
 *   **Gamma (Shadows) Slider:** Bends the curve of the midtones without clipping your whites or blacks. Adjusting Gamma allows you to precisely control how quickly the dither dots fade into the dark base plate, keeping details visible without washing out highlights.
-*   **Independent Pop Color Boost:** Select a mask layer in your main window and adjust the boost slider inside LumaMix. This artificially brightens the pixels *only* inside that painted mask before the dither runs, letting you flood backgrounds with vibrant color pops independently of the rest of the image [1].
-*   **◀ Hide Settings Button:** On smaller screens, the settings sidebar can crowd the image. Click **`◀ Hide Settings`** in the top bar to collapse the controls and center your unwarped dithered preview at its full `500px` size [1].
+*   **Independent Pop Color Boost:** Select a mask layer in your main window and adjust the boost slider inside LumaMix. This artificially brightens the pixels *only* inside that painted mask before the dither runs, letting you flood backgrounds with vibrant color pops independently of the rest of the image.
+*   **◀ Hide Settings Button:** On smaller screens, the settings sidebar can crowd the image. Click **`◀ Hide Settings`** in the top bar to collapse the controls and center your unwarped dithered preview at its full `500px` size.
 
 ***
 
@@ -87,12 +87,12 @@ Print massive, wall-sized creations by slicing your designs into a modular tile 
 
 #### **🧱 Flat Art Studio & Edge-Preserving Cartoonizer (Pro Feature)**
 The perfect tool for logos, signs, and coasters. Turn vectors and flat colors into multi-part assemblies.
-*   **The Detail Level Slider:** When converting high-frequency photographs into flat art, the image can be too "busy." Drag the **Detail Level** slider down to run a high-sigma Bilateral Filter and Posterization. This smooths out hair, noise, and straw while preserving sharp facial boundaries, creating a bold "pop-art" vector model that slices flawlessly [2].
+*   **The Detail Level Slider:** When converting high-frequency photographs into flat art, the image can be too "busy." Drag the **Detail Level** slider down to run a high-sigma Bilateral Filter and Posterization. This smooths out hair, noise, and straw while preserving sharp facial boundaries, creating a bold "pop-art" vector model that slices flawlessly.
 
 #### **🪄 Magic Lift (Subject Isolation)**
 "Lift" specific objects (like a red umbrella in a B&W photo) so they print at a higher Z-height.
-1.  Toggle **"Edit Mask"** ON [1].
-2.  **Left Click** on the object to mask it (turns Green). **Right Click** to add missed spots [1].
+1.  Toggle **"Edit Mask"** ON.
+2.  **Left Click** on the object to mask it (turns Green). **Right Click** to add missed spots.
 3.  Adjust **"Lift"** slider to physically raise the object's geometry.
 
 #### **🧱 Force Solid (Vibrant Mode)**
@@ -116,15 +116,15 @@ To get the correct results, your slicer (Bambu Studio, Orca, Cura, PrusaSlicer) 
 #### **Workflow A: Standard STL (Sequential Color Swaps)**
 When you save your standard art, LumaLayer generates a **Recipe (HTML/Text)**. 
 1.  Open the Recipe file.
-2.  It will tell you exactly which layer number to swap your filaments (e.g., *Layer 18: Swap to Red*) [2].
-3.  In your slicer, right-click the layer slider and select **"Add Pause"** or **"Change Filament"** at those specific numbers [2].
+2.  It will tell you exactly which layer number to swap your filaments (e.g., *Layer 18: Swap to Red*).
+3.  In your slicer, right-click the layer slider and select **"Add Pause"** or **"Change Filament"** at those specific numbers.
 
 #### **Workflow B: 3MF Color Pop (Multi-Material Assembly)**
-When exporting a multi-color dither or flat-art print, LumaLayer packages the models into a single, pre-aligned **3MF Component Assembly** [1].
+When exporting a multi-color dither or flat-art print, LumaLayer packages the models into a single, pre-aligned **3MF Component Assembly**.
 1.  In your slicer, open your pre-configured dither template canvas (e.g., `LumaLayer_Canvas.3mf`).
 2.  Delete the placeholder canvas.
-3.  Select **Add File (Ctrl + I)**, paste the copied path from your clipboard, and click **Import as a Single Object with Multiple Parts** [1].
-4.  Assign your colored filaments to their matching numbered slots in the Objects list [1]. The slicer will slice them simultaneously, automatically managing the multi-material toolpaths [1]!
+3.  Select **Add File (Ctrl + I)**, paste the copied path from your clipboard, and click **Import as a Single Object with Multiple Parts**. 
+4.  Assign your colored filaments to their matching numbered slots in the Objects list [1]. The slicer will slice them simultaneously, automatically managing the multi-material toolpaths!
 
 ***
 
