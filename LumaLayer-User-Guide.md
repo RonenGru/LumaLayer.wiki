@@ -41,9 +41,14 @@ Located in the Sidebar under the **"Cookie Cutter (Shaping)"** and **"Text Overl
 
 Located in the top menu under **Tools > LumaMix Studio...**. This engine allows you to print full-color photographs using multi-material hardware (like the Bambu Lab AMS).
 
+*   **🎨 Multi-Mask Painting Workflow:** You can literally paint different parts of your image to print in different physical colors [1]. 
+    1. In the main LumaLayer window, click **`+ New Mask`** inside the Color Masks panel to create a new paint layer, assign a color swatch, and select it [1].
+    2. Use the **Brush**, **Eraser**, or **Magic Wand** to paint specific regions of your reference image (e.g., painting the dog's shirt orange, and the background blue) [1]. 
+    3. Click **`+ New Mask`** again to add more layers and paint other sections [1]. 
+    4. When you open LumaMix, these painted regions will automatically render as distinct dithered colors and export as pre-aligned multi-material parts inside your 3MF package [1]!
 *   **Dither Engines:** Choose between **Floyd-Steinberg** (for traditional, high-frequency dot dithering) and **Riemersma (Organic)** (which uses a space-filling Hilbert curve to eliminate directional artifacts).
 *   **Brightness & Contrast Sliders:** Adjust the dynamic range of your dither preview in real-time.
-*   **Gamma (Shadows) Slider:** Bends the curve of the midtones without clipping your whites or blacks. Adjusting Gamma allows you to dial in the perfect 3D transition shadows on faces and textured surfaces.
+*   **Gamma (Shadows) Slider:** Bends the curve of the midtones without clipping your whites or blacks. Adjusting Gamma allows you to precisely control how quickly the dither dots fade into the dark base plate, keeping details visible without washing out highlights.
 *   **Independent Pop Color Boost:** Select a mask layer in your main window and adjust the boost slider inside LumaMix. This artificially brightens the pixels *only* inside that painted mask before the dither runs, letting you flood backgrounds with vibrant color pops independently of the rest of the image [1].
 *   **◀ Hide Settings Button:** On smaller screens, the settings sidebar can crowd the image. Click **`◀ Hide Settings`** in the top bar to collapse the controls and center your unwarped dithered preview at its full `500px` size [1].
 
