@@ -8,7 +8,7 @@ Welcome to LumaLayer! This tool is designed to turn 2D images into 3D filament p
 ### **Key Concepts**
 *   **Height = Brightness:** Dark pixels print low. Light pixels print high.
 *   **Blending:** We use very thin layers (0.08mm). By stacking different colors, we can predict exactly how they blend to create new shades based on the **Beer-Lambert Law** of light physics.
-*   **Dithering:** High-frequency, multi-color pixel arrangements. Instead of solid horizontal color slabs, dithering prints micro-scale dots of different colors side-by-side to replicate complex photographic gradients on flat 3D surfaces [1].
+*   **Dithering:** High-frequency, multi-color pixel arrangements. Instead of solid horizontal color slabs, dithering prints micro-scale dots of different colors side-by-side to replicate complex photographic gradients on flat 3D surfaces.
 *   **Merchandise Factory:** LumaLayer isn't just for making plates; it generates ready-to-sell products like **interlocking puzzles**, **large-scale tile murals**, and **packaging**.
 
 ***
@@ -20,7 +20,7 @@ The screen is divided into three main sections:
 3.  **Right Panel (Simulation):** The preview. Shows a physics-based simulation of how the final plastic object will look.
 
 **💡 Pro Tip for Laptop Users (Sidebar Cleanup):**
-LumaLayer Pro features a **Collapsible Sidebar Accordion** [1]. Click the **`▶`** arrow next to any category header (like Cookie Cutter or Puzzle Factory) to collapse unused tools [1]. To scale the interface, use **View > Zoom** in the top menu (125% - 150% is recommended for High-DPI laptops).
+LumaLayer Pro features a **Collapsible Sidebar Accordion**. Click the **`▶`** arrow next to any category header (like Cookie Cutter or Puzzle Factory) to collapse unused tools. To scale the interface, use **View > Zoom** in the top menu (125% - 150% is recommended for High-DPI laptops).
 
 ***
 
@@ -41,7 +41,7 @@ Located in the Sidebar under the **"Cookie Cutter (Shaping)"** and **"Text Overl
 
 Located in the top menu under **Tools > LumaMix Studio...**. This engine allows you to print full-color photographs using multi-material hardware (like the Bambu Lab AMS).
 
-*   **🎨 Multi-Mask Painting Workflow:** You can literally paint different parts of your image to print in different physical colors [1]. 
+*   **🎨 Multi-Mask Painting Workflow:** You can literally paint different parts of your image to print in different physical colors. 
     1. In the main LumaLayer window, click **`+ New Mask`** inside the Color Masks panel to create a new paint layer, assign a color swatch, and select it.
     2. Use the **Brush**, **Eraser**, or **Magic Wand** to paint specific regions of your reference image (e.g., painting the dog's shirt orange, and the background blue). 
     3. Click **`+ New Mask`** again to add more layers and paint other sections. 
@@ -124,7 +124,7 @@ When exporting a multi-color dither or flat-art print, LumaLayer packages the mo
 1.  In your slicer, open your pre-configured dither template canvas (e.g., `LumaLayer_Canvas.3mf`).
 2.  Delete the placeholder canvas.
 3.  Select **Add File (Ctrl + I)**, paste the copied path from your clipboard, and click **Import as a Single Object with Multiple Parts**. 
-4.  Assign your colored filaments to their matching numbered slots in the Objects list [1]. The slicer will slice them simultaneously, automatically managing the multi-material toolpaths!
+4.  Assign your colored filaments to their matching numbered slots in the Objects list. The slicer will slice them simultaneously, automatically managing the multi-material toolpaths!
 
 ***
 
